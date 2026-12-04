@@ -1,0 +1,1 @@
+{"name":"entradaec","private":true,"type":"module","scripts":{"start":"node server.js","test":"node --test tienda.test.js"},"engines":{"node":">=24"}}
