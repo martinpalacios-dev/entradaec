@@ -1,0 +1,1 @@
+Use Node.js 24 y SQLite. La compra y el descuento de cupo pertenecen a una transacción. Un reintento confirmado devuelve el mismo comprobante. Antes de proponer un cambio ejecute npm test e informe qué casos cubre. Use datos ficticios. Solicite revisión humana para publicar.
